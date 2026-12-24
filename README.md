@@ -9,4 +9,5 @@ The original PDF documents were my personal working notes. I later revised and r
 The lab has two parts:
 
 Part 1 : installing Splunk Enterprise, deploying Universal Forwarders and collecting Windows logs.
+
 Part 2 : troubleshooting a broken log collection chain, writing a Splunk query to detect brute-force attempts, correlating failed and successful logons, and writing a short incident report.
